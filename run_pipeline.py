@@ -6,7 +6,7 @@ from pathlib import Path
 
 # --- CONFIGURATION ---
 # Change this path to your new audio file!
-AUDIO_FILE = "data/user_audio/test_user.wav"
+AUDIO_FILE = "data/user_audio/sentence_1.wav"
 # ---------------------
 
 ROOT = Path(__file__).resolve().parent
@@ -18,26 +18,26 @@ def run_command(command, description):
         # Run the command and capture output (streaming it to console)
         result = subprocess.run(command, check=True)
         if result.returncode == 0:
-            print(f"✅ {description} Complete.")
+            print(f"{description} Complete.")
         else:
-            print(f"❌ {description} Failed!")
+            print(f" {description} Failed!")
             sys.exit(1)
     except subprocess.CalledProcessError as e:
-        print(f"❌ Error running {description}: {e}")
+        print(f" Error running {description}: {e}")
         sys.exit(1)
     except Exception as e:
-        print(f"❌ Unexpected error: {e}")
+        print(f"Unexpected error: {e}")
         sys.exit(1)
 
 def main():
     print("="*50)
-    print(f"🚀 STARTING SPEECH THERAPY PIPELINE")
-    print(f"📂 Audio File: {AUDIO_FILE}")
+    print(f" STARTING SPEECH THERAPY PIPELINE")
+    print(f" Audio File: {AUDIO_FILE}")
     print("="*50)
 
     # 1. Check if audio exists
     if not os.path.exists(AUDIO_FILE):
-        print(f"❌ Error: Audio file not found at {AUDIO_FILE}")
+        print(f" Error: Audio file not found at {AUDIO_FILE}")
         print("Please check the path in run_pipeline.py")
         sys.exit(1)
 
@@ -79,8 +79,8 @@ def main():
     run_command(cmd_report, "Step 7: Generating Final Report")
 
     print("\n" + "="*50)
-    print("✨ PIPELINE FINISHED SUCCESSFULLY! ✨")
-    print(f"📄 Report saved to: metadata/assessment_result.json")
+    print(" PIPELINE FINISHED SUCCESSFULLY! ")
+    print(f" Report saved to: metadata/assessment_result.json")
     print("="*50)
 
 if __name__ == "__main__":

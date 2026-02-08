@@ -1,405 +1,120 @@
 [
   {
-    "word": "The",
-    "status": "Mispronounced",
-    "score": 0.5703857142857143,
-    "details": [
-      {
-        "phoneme": "DH",
-        "score": 0.6981,
-        "weight": 1.1,
-        "detected": "B"
-      },
-      {
-        "phoneme": "AH",
-        "score": 0.4299,
-        "weight": 1.0,
-        "detected": "AY"
-      }
-    ]
-  },
-  {
-    "word": "cat",
-    "status": "Mispronounced",
-    "score": 0.41721176470588234,
-    "details": [
-      {
-        "phoneme": "K",
-        "score": 0.7657,
-        "weight": 1.2,
-        "detected": "B"
-      },
-      {
-        "phoneme": "AE",
-        "score": 0.0,
-        "weight": 1.0,
-        "detected": "IH0"
-      },
-      {
-        "phoneme": "T",
-        "score": 0.4164,
-        "weight": 1.2,
-        "detected": "AO"
-      }
-    ]
-  },
-  {
-    "word": "sat",
-    "status": "Mispronounced",
-    "score": 0.5387090909090909,
-    "details": [
-      {
-        "phoneme": "S",
-        "score": 0.7262,
-        "weight": 1.1,
-        "detected": "V"
-      },
-      {
-        "phoneme": "AE",
-        "score": 0.0404,
-        "weight": 1.0,
-        "detected": "OY1"
-      },
-      {
-        "phoneme": "T",
-        "score": 0.7821,
-        "weight": 1.2,
-        "detected": "UH1"
-      }
-    ]
-  },
-  {
-    "word": "on",
-    "status": "Mispronounced",
-    "score": 0.51845,
-    "details": [
-      {
-        "phoneme": "AA",
-        "score": 0.2618,
-        "weight": 1.0,
-        "detected": "UW1"
-      },
-      {
-        "phoneme": "N",
-        "score": 0.7751,
-        "weight": 1.0,
-        "detected": "M"
-      }
-    ]
-  },
-  {
-    "word": "the",
-    "status": "Mispronounced",
-    "score": 0.41533809523809523,
-    "details": [
-      {
-        "phoneme": "DH",
-        "score": 0.6481,
-        "weight": 1.1,
-        "detected": "NG"
-      },
-      {
-        "phoneme": "AH",
-        "score": 0.1593,
-        "weight": 1.0,
-        "detected": "OY1"
-      }
-    ]
-  },
-  {
-    "word": "mat",
-    "status": "Correct",
-    "score": 0.6977687499999999,
-    "details": [
-      {
-        "phoneme": "M",
-        "score": 0.7053,
-        "weight": 1.0,
-        "detected": "ZH"
-      },
-      {
-        "phoneme": "AE",
-        "score": 0.7802,
-        "weight": 1.0,
-        "detected": "OW"
-      },
-      {
-        "phoneme": "T",
-        "score": 0.6228,
-        "weight": 1.2,
-        "detected": "ZH"
-      }
-    ]
-  },
-  {
-    "word": "she",
-    "status": "Correct",
-    "score": 0.64625,
-    "details": [
-      {
-        "phoneme": "SH",
-        "score": 0.6073,
-        "weight": 1.0,
-        "detected": "P"
-      },
-      {
-        "phoneme": "IY",
-        "score": 0.6852,
-        "weight": 1.0,
-        "detected": "Z"
-      }
-    ]
-  },
-  {
-    "word": "sells",
-    "status": "Correct",
-    "score": 0.7598642857142857,
-    "details": [
-      {
-        "phoneme": "S",
-        "score": 0.8196,
-        "weight": 1.1,
-        "detected": "W"
-      },
-      {
-        "phoneme": "EH",
-        "score": 0.5554,
-        "weight": 1.0,
-        "detected": "B"
-      },
-      {
-        "phoneme": "L",
-        "score": 0.7855,
-        "weight": 1.0,
-        "detected": "OY1"
-      },
-      {
-        "phoneme": "Z",
-        "score": 0.8627,
-        "weight": 1.1,
-        "detected": "B"
-      }
-    ]
-  },
-  {
-    "word": "seashells",
-    "status": "Correct",
-    "score": 0.6894629032258066,
-    "details": [
-      {
-        "phoneme": "S",
-        "score": 0.8357,
-        "weight": 1.1,
-        "detected": "B"
-      },
-      {
-        "phoneme": "IY",
-        "score": 0.7325,
-        "weight": 1.0,
-        "detected": "AY"
-      },
-      {
-        "phoneme": "SH",
-        "score": 0.5811,
-        "weight": 1.0,
-        "detected": "F"
-      },
-      {
-        "phoneme": "EH",
-        "score": 0.5757,
-        "weight": 1.0,
-        "detected": "L"
-      },
-      {
-        "phoneme": "L",
-        "score": 0.805,
-        "weight": 1.0,
-        "detected": "K"
-      },
-      {
-        "phoneme": "Z",
-        "score": 0.601,
-        "weight": 1.1,
-        "detected": "Z"
-      }
-    ]
-  },
-  {
     "word": "I",
     "status": "Correct",
-    "score": 0.6812,
+    "score": 0.6981,
     "details": [
       {
         "phoneme": "AY",
-        "score": 0.6812,
+        "score": 0.6981,
         "weight": 1.0,
-        "detected": "AE1"
+        "detected": "B"
       }
     ]
   },
   {
     "word": "like",
-    "status": "Correct",
-    "score": 0.6920125,
+    "status": "Mispronounced",
+    "score": 0.5738125,
     "details": [
       {
         "phoneme": "L",
-        "score": 0.8123,
+        "score": 0.4299,
         "weight": 1.0,
-        "detected": "F"
+        "detected": "AY"
       },
       {
         "phoneme": "AY",
-        "score": 0.6705,
+        "score": 0.4031,
         "weight": 1.0,
         "detected": "B"
       },
       {
         "phoneme": "K",
-        "score": 0.6097,
+        "score": 0.836,
         "weight": 1.2,
-        "detected": "OY1"
+        "detected": "B"
       }
     ]
   },
   {
-    "word": "intelligent",
+    "word": "this",
     "status": "Correct",
-    "score": 0.6336307692307693,
+    "score": 0.6622531249999999,
     "details": [
       {
+        "phoneme": "DH",
+        "score": 0.6527,
+        "weight": 1.1,
+        "detected": "OY1"
+      },
+      {
         "phoneme": "IH",
-        "score": 0.5067,
+        "score": 0.7056,
         "weight": 1.0,
+        "detected": "UH1"
+      },
+      {
+        "phoneme": "S",
+        "score": 0.6324,
+        "weight": 1.1,
         "detected": "F"
-      },
+      }
+    ]
+  },
+  {
+    "word": "black",
+    "status": "Mispronounced",
+    "score": 0.5700318181818181,
+    "details": [
       {
-        "phoneme": "N",
-        "score": 0.7591,
-        "weight": 1.0,
-        "detected": "S"
-      },
-      {
-        "phoneme": "T",
-        "score": 0.7037,
+        "phoneme": "B",
+        "score": 0.3656,
         "weight": 1.2,
-        "detected": "OY1"
-      },
-      {
-        "phoneme": "EH",
-        "score": 0.5193,
-        "weight": 1.0,
-        "detected": "OY1"
+        "detected": "OY"
       },
       {
         "phoneme": "L",
-        "score": 0.7616,
-        "weight": 1.0,
-        "detected": "B"
-      },
-      {
-        "phoneme": "AH",
-        "score": 0.5764,
-        "weight": 1.0,
-        "detected": "G"
-      },
-      {
-        "phoneme": "JH",
-        "score": 0.6603,
+        "score": 0.554,
         "weight": 1.0,
         "detected": "OY1"
       },
       {
-        "phoneme": "AH",
-        "score": 0.3251,
-        "weight": 1.0,
-        "detected": "AY"
-      },
-      {
-        "phoneme": "N",
-        "score": 0.6809,
+        "phoneme": "AE",
+        "score": 0.7377,
         "weight": 1.0,
         "detected": "B"
       },
       {
-        "phoneme": "T",
-        "score": 0.7966,
+        "phoneme": "K",
+        "score": 0.6481,
         "weight": 1.2,
         "detected": "NG"
       }
     ]
   },
   {
-    "word": "speech",
-    "status": "Correct",
-    "score": 0.613746511627907,
-    "details": [
-      {
-        "phoneme": "S",
-        "score": 0.3571,
-        "weight": 1.1,
-        "detected": "G"
-      },
-      {
-        "phoneme": "P",
-        "score": 0.844,
-        "weight": 1.2,
-        "detected": "W"
-      },
-      {
-        "phoneme": "IY",
-        "score": 0.6156,
-        "weight": 1.0,
-        "detected": "M"
-      },
-      {
-        "phoneme": "CH",
-        "score": 0.6179,
-        "weight": 1.0,
-        "detected": "P"
-      }
-    ]
-  },
-  {
-    "word": "therapy",
+    "word": "ship",
     "status": "Mispronounced",
-    "score": 0.5727123076923076,
+    "score": 0.5182249999999999,
     "details": [
       {
-        "phoneme": "TH",
-        "score": 0.6959,
-        "weight": 1.2,
-        "detected": "IH0"
-      },
-      {
-        "phoneme": "EH",
-        "score": 0.6234,
+        "phoneme": "SH",
+        "score": 0.1593,
         "weight": 1.0,
-        "detected": "IY1"
+        "detected": "OY1"
       },
       {
-        "phoneme": "R",
-        "score": 0.7295,
-        "weight": 1.1,
-        "detected": "L"
-      },
-      {
-        "phoneme": "AH",
-        "score": 0.4482,
-        "weight": 1.0,
-        "detected": "IY1"
-      },
-      {
-        "phoneme": "P",
-        "score": 0.2445,
-        "weight": 1.2,
-        "detected": "Z"
-      },
-      {
-        "phoneme": "IY",
-        "score": 0.7201,
+        "phoneme": "IH",
+        "score": 0.7945,
         "weight": 1.0,
         "detected": "D"
+      },
+      {
+        "phoneme": "P",
+        "score": 0.5871,
+        "weight": 1.2,
+        "detected": "B"
       }
     ]
   }

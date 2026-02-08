@@ -14,6 +14,20 @@
     "best_match_score": 0.8609
   },
   {
+    "file": "0000_i_AY.wav",
+    "phoneme": "AY",
+    "similarity": 0.3817,
+    "best_match_phoneme": "ZH",
+    "best_match_score": 0.9012
+  },
+  {
+    "file": "0000_im_AY.wav",
+    "phoneme": "AY",
+    "similarity": 0.8038,
+    "best_match_phoneme": "AO",
+    "best_match_score": 0.8549
+  },
+  {
     "file": "0000_the_DH.wav",
     "phoneme": "DH",
     "similarity": 0.6981,
@@ -40,6 +54,20 @@
     "similarity": 0.1941,
     "best_match_phoneme": "UW1",
     "best_match_score": 0.8355
+  },
+  {
+    "file": "0001_im_M.wav",
+    "phoneme": "M",
+    "similarity": 0.441,
+    "best_match_phoneme": "UW",
+    "best_match_score": 0.8354
+  },
+  {
+    "file": "0001_like_L.wav",
+    "phoneme": "L",
+    "similarity": 0.0952,
+    "best_match_phoneme": "UW",
+    "best_match_score": 0.7097
   },
   {
     "file": "0001_the_AH.wav",
@@ -70,11 +98,25 @@
     "best_match_score": 0.8633
   },
   {
+    "file": "0002_going_G.wav",
+    "phoneme": "G",
+    "similarity": 0.5129,
+    "best_match_phoneme": "UW",
+    "best_match_score": 0.8854
+  },
+  {
     "file": "0002_hello_L.wav",
     "phoneme": "L",
     "similarity": 0.7657,
     "best_match_phoneme": "B",
     "best_match_score": 0.9037
+  },
+  {
+    "file": "0002_like_AY.wav",
+    "phoneme": "AY",
+    "similarity": 0.4031,
+    "best_match_phoneme": "B",
+    "best_match_score": 0.8695
   },
   {
     "file": "0003_big_B.wav",
@@ -98,6 +140,13 @@
     "best_match_score": 0.8278
   },
   {
+    "file": "0003_going_OW.wav",
+    "phoneme": "OW",
+    "similarity": 0.6623,
+    "best_match_phoneme": "AA1",
+    "best_match_score": 0.8001
+  },
+  {
     "file": "0003_hello_OW.wav",
     "phoneme": "OW",
     "similarity": 0.4147,
@@ -110,6 +159,13 @@
     "similarity": 0.0,
     "best_match_phoneme": "IH0",
     "best_match_score": 0.8525
+  },
+  {
+    "file": "0003_like_K.wav",
+    "phoneme": "K",
+    "similarity": 0.836,
+    "best_match_phoneme": "B",
+    "best_match_score": 0.8508
   },
   {
     "file": "0004_big_IH.wav",
@@ -140,6 +196,20 @@
     "best_match_score": 0.8321
   },
   {
+    "file": "0004_going_IH.wav",
+    "phoneme": "IH",
+    "similarity": 0.8374,
+    "best_match_phoneme": "IH",
+    "best_match_score": 0.8374
+  },
+  {
+    "file": "0004_this_DH.wav",
+    "phoneme": "DH",
+    "similarity": 0.6527,
+    "best_match_phoneme": "OY1",
+    "best_match_score": 0.8437
+  },
+  {
     "file": "0005_big_G.wav",
     "phoneme": "G",
     "similarity": 0.5886,
@@ -154,11 +224,25 @@
     "best_match_score": 0.825
   },
   {
+    "file": "0005_going_NG.wav",
+    "phoneme": "NG",
+    "similarity": 0.409,
+    "best_match_phoneme": "F",
+    "best_match_score": 0.8296
+  },
+  {
     "file": "0005_sat_S.wav",
     "phoneme": "S",
     "similarity": 0.7262,
     "best_match_phoneme": "V",
     "best_match_score": 0.9067
+  },
+  {
+    "file": "0005_this_IH.wav",
+    "phoneme": "IH",
+    "similarity": 0.7056,
+    "best_match_phoneme": "UH1",
+    "best_match_score": 0.896
   },
   {
     "file": "0006_birds_B.wav",
@@ -189,11 +273,32 @@
     "best_match_score": 0.9158
   },
   {
+    "file": "0006_this_S.wav",
+    "phoneme": "S",
+    "similarity": 0.6013,
+    "best_match_phoneme": "JH",
+    "best_match_score": 0.837
+  },
+  {
+    "file": "0006_to_T.wav",
+    "phoneme": "T",
+    "similarity": 0.6324,
+    "best_match_phoneme": "F",
+    "best_match_score": 0.8091
+  },
+  {
     "file": "0007_birds_ER.wav",
     "phoneme": "ER",
     "similarity": 0.7621,
     "best_match_phoneme": "OY",
     "best_match_score": 0.8381
+  },
+  {
+    "file": "0007_black_B.wav",
+    "phoneme": "B",
+    "similarity": 0.9517,
+    "best_match_phoneme": "B",
+    "best_match_score": 0.9517
   },
   {
     "file": "0007_everyone_IY.wav",
@@ -217,11 +322,25 @@
     "best_match_score": 0.8866
   },
   {
+    "file": "0007_to_UW.wav",
+    "phoneme": "UW",
+    "similarity": 0.3656,
+    "best_match_phoneme": "OY",
+    "best_match_score": 0.8196
+  },
+  {
     "file": "0008_birds_D.wav",
     "phoneme": "D",
     "similarity": 0.7178,
     "best_match_phoneme": "UH1",
     "best_match_score": 0.9255
+  },
+  {
+    "file": "0008_black_L.wav",
+    "phoneme": "L",
+    "similarity": 0.7829,
+    "best_match_phoneme": "B",
+    "best_match_score": 0.951
   },
   {
     "file": "0008_everyone_W.wav",
@@ -245,11 +364,25 @@
     "best_match_score": 0.8836
   },
   {
+    "file": "0008_read_R.wav",
+    "phoneme": "R",
+    "similarity": 0.554,
+    "best_match_phoneme": "OY1",
+    "best_match_score": 0.855
+  },
+  {
     "file": "0009_birds_Z.wav",
     "phoneme": "Z",
     "similarity": 0.6134,
     "best_match_phoneme": "OY1",
     "best_match_score": 0.7471
+  },
+  {
+    "file": "0009_black_AE.wav",
+    "phoneme": "AE",
+    "similarity": 0.5637,
+    "best_match_phoneme": "K",
+    "best_match_score": 0.87
   },
   {
     "file": "0009_everyone_AH.wav",
@@ -273,6 +406,20 @@
     "best_match_score": 0.8548
   },
   {
+    "file": "0009_read_EH.wav",
+    "phoneme": "EH",
+    "similarity": 0.7377,
+    "best_match_phoneme": "B",
+    "best_match_score": 0.8892
+  },
+  {
+    "file": "0010_black_K.wav",
+    "phoneme": "K",
+    "similarity": 0.6023,
+    "best_match_phoneme": "S",
+    "best_match_score": 0.8698
+  },
+  {
     "file": "0010_everyone_N.wav",
     "phoneme": "N",
     "similarity": 0.6733,
@@ -287,11 +434,25 @@
     "best_match_score": 0.8715
   },
   {
+    "file": "0010_read_D.wav",
+    "phoneme": "D",
+    "similarity": 0.451,
+    "best_match_phoneme": "IY1",
+    "best_match_score": 0.6593
+  },
+  {
     "file": "0010_the_DH.wav",
     "phoneme": "DH",
     "similarity": 0.6481,
     "best_match_phoneme": "NG",
     "best_match_score": 0.837
+  },
+  {
+    "file": "0011_a_AH.wav",
+    "phoneme": "AH",
+    "similarity": 0.4743,
+    "best_match_phoneme": "OY",
+    "best_match_score": 0.8935
   },
   {
     "file": "0011_everyone_,.wav",
@@ -315,6 +476,13 @@
     "best_match_score": 0.8897
   },
   {
+    "file": "0011_ship_SH.wav",
+    "phoneme": "SH",
+    "similarity": 0.5225,
+    "best_match_phoneme": "ZH",
+    "best_match_score": 0.9045
+  },
+  {
     "file": "0011_the_AH.wav",
     "phoneme": "AH",
     "similarity": 0.6846,
@@ -327,6 +495,13 @@
     "similarity": 0.1593,
     "best_match_phoneme": "OY1",
     "best_match_score": 0.8628
+  },
+  {
+    "file": "0012_comic_K.wav",
+    "phoneme": "K",
+    "similarity": 0.8138,
+    "best_match_phoneme": "AH",
+    "best_match_score": 0.8317
   },
   {
     "file": "0012_flew_UW.wav",
@@ -355,6 +530,20 @@
     "similarity": 0.7053,
     "best_match_phoneme": "ZH",
     "best_match_score": 0.9588
+  },
+  {
+    "file": "0012_ship_IH.wav",
+    "phoneme": "IH",
+    "similarity": 0.7945,
+    "best_match_phoneme": "D",
+    "best_match_score": 0.8355
+  },
+  {
+    "file": "0013_comic_AA.wav",
+    "phoneme": "AA",
+    "similarity": 0.4964,
+    "best_match_phoneme": "AE",
+    "best_match_score": 0.7249
   },
   {
     "file": "0013_mat_AE.wav",
@@ -392,6 +581,20 @@
     "best_match_score": 0.7802
   },
   {
+    "file": "0013_ship_P.wav",
+    "phoneme": "P",
+    "similarity": 0.5871,
+    "best_match_phoneme": "B",
+    "best_match_score": 0.9318
+  },
+  {
+    "file": "0014_comic_M.wav",
+    "phoneme": "M",
+    "similarity": 0.656,
+    "best_match_phoneme": "UW",
+    "best_match_score": 0.9106
+  },
+  {
     "file": "0014_mat_T.wav",
     "phoneme": "T",
     "similarity": 0.4971,
@@ -418,6 +621,13 @@
     "similarity": 0.6228,
     "best_match_phoneme": "ZH",
     "best_match_score": 0.8616
+  },
+  {
+    "file": "0015_comic_IH.wav",
+    "phoneme": "IH",
+    "similarity": 0.6419,
+    "best_match_phoneme": "CH",
+    "best_match_score": 0.7697
   },
   {
     "file": "0015_mat_,.wav",
@@ -453,6 +663,13 @@
     "similarity": 0.6073,
     "best_match_phoneme": "P",
     "best_match_score": 0.7723
+  },
+  {
+    "file": "0016_comic_K.wav",
+    "phoneme": "K",
+    "similarity": 0.6549,
+    "best_match_phoneme": "OY1",
+    "best_match_score": 0.7995
   },
   {
     "file": "0016_is_IH.wav",
@@ -497,6 +714,13 @@
     "best_match_score": 0.9001
   },
   {
+    "file": "0017_book_B.wav",
+    "phoneme": "B",
+    "similarity": 0.6834,
+    "best_match_phoneme": "JH",
+    "best_match_score": 0.8238
+  },
+  {
     "file": "0017_is_IH1.wav",
     "phoneme": "IH1",
     "similarity": 0.37,
@@ -530,6 +754,13 @@
     "similarity": 0.8196,
     "best_match_phoneme": "W",
     "best_match_score": 0.9055
+  },
+  {
+    "file": "0018_book_UH.wav",
+    "phoneme": "UH",
+    "similarity": 0.7991,
+    "best_match_phoneme": "W",
+    "best_match_score": 0.8856
   },
   {
     "file": "0018_harshit_HH.wav",
@@ -572,6 +803,13 @@
     "similarity": 0.5554,
     "best_match_phoneme": "B",
     "best_match_score": 0.9323
+  },
+  {
+    "file": "0019_book_K.wav",
+    "phoneme": "K",
+    "similarity": 0.8352,
+    "best_match_phoneme": "Z",
+    "best_match_score": 0.9275
   },
   {
     "file": "0019_harshit_AA.wav",
